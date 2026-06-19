@@ -1,0 +1,12 @@
+@import url('https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Prevent white flash on load */
+html, body, #root {
+  background-color: #0a0a0a;
+  margin: 0;
+  padding: 0;
+}
